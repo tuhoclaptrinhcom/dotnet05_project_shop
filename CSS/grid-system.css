@@ -1,0 +1,33 @@
+.grid {
+    background-color: orange;
+    width: 800px;
+    height: 800px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap:10px;
+}
+
+.item {
+    background-color: green;
+
+}
+
+.item1{ 
+    /*
+        grid-column: n / span m
+        n : vị trí trên cột 
+        m : số cột chiếm
+    */
+    grid-column: 1 / span 2;
+    /*
+        grid-row: n/ span m
+        n: vị trí trên dòng 
+        m: số dòng chiếm
+    */
+    grid-row: 1 / span 2;
+}
+
+.item10 {
+    grid-column: 3 / span 2;
+    grid-row: 3 / span 2;
+}

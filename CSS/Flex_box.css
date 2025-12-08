@@ -1,0 +1,25 @@
+.flex-container{
+    width: 400px;
+    height: 600;
+    background: orange;
+    display: flex; /*mặc định flex-direction : row */
+    flex-direction: row; /*trục chính là row hoặc column*/
+    justify-content: center;/*Chiều của trục chính*/
+    align-items: center;/*Chiều của trục phụ*/
+    gap: 10px; /*khoảng cách giữa những item*/
+
+    justify-content: space-between; /* trãi đều các item có khoảng cách bằng nhau từ ngoài vào trong*/
+
+    justify-content: space-around;/* trãi đều các item có khoảng cách bằng nhau từ ngoài vào trong có thêm khoảng cách 2 bên bằng khoảng giữa của các item*/
+
+    flex-wrap: wrap;/* Khi full độ của thẻ flex-container thì sẽ xuống dòng */
+
+}
+
+
+.item{
+    width: 100px;
+    height: 150px;
+    background: green;
+
+}
